@@ -6,9 +6,9 @@ import { CAL } from "@/lib/config";
 import { FadeIn, FadeUp, ScaleIn, Stagger, StaggerItem } from "@/components/motion";
 
 export const metadata: Metadata = {
-  title: "Soins Énergétiques",
+  title: "Soins Énergétiques & Magnétisme en Haute-Savoie — À distance",
   description:
-    "Découvrez les soins énergétiques à distance proposés par Marie. Rééquilibrage énergétique, détente profonde et bien-être général. 60€ la séance.",
+    "Soins énergétiques et magnétisme avec Marie en Haute-Savoie (Megève). Rééquilibrage énergétique, détente profonde et bien-être. Soin à distance — 60€ la séance, partout en France.",
   alternates: { canonical: "https://www.lesclesvibratoires.fr/soins-energetiques" },
 };
 
@@ -33,6 +33,11 @@ export default function SoinsEnergetiques() {
                   Soins Énergétiques
                 </h1>
                 <div className="w-24 h-0.5 bg-gradient-to-r from-[#d4af37] to-transparent mb-6" />
+              </FadeUp>
+              <FadeUp delay={0.15}>
+                <p className="text-base text-[#8B6F47] mb-4">
+                  Magnétisme avec Marie — Haute-Savoie (Megève), soin à distance partout en France
+                </p>
               </FadeUp>
               <FadeUp delay={0.2}>
                 <p className="text-lg text-[#7D7068] leading-relaxed mb-6">

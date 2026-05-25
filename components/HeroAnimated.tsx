@@ -51,11 +51,18 @@ export default function HeroAnimated() {
           />
 
           <motion.p
-            className="text-lg sm:text-xl text-[#7D7068] max-w-2xl mx-auto mb-10 leading-relaxed"
+            className="text-lg sm:text-xl text-[#7D7068] max-w-2xl mx-auto mb-4 leading-relaxed"
             {...item(0.35)}
           >
             Découvrez vos clés de transformation pour mieux vous connaître
             et vous reconnecter à vous-même, avec authenticité et bienveillance.
+          </motion.p>
+
+          <motion.p
+            className="text-sm sm:text-base text-[#8B6F47] max-w-2xl mx-auto mb-10 leading-relaxed"
+            {...item(0.4)}
+          >
+            Marie, praticienne en Haute-Savoie (Megève) — consultations à distance partout en France.
           </motion.p>
 
           <motion.div

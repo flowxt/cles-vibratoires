@@ -5,9 +5,9 @@ import { CAL } from "@/lib/config";
 import { FadeIn, FadeUp, ScaleIn, Stagger, StaggerItem } from "@/components/motion";
 
 export const metadata: Metadata = {
-  title: "Numérologie Stratégique®",
+  title: "Numérologie Stratégique® en Haute-Savoie — Megève, Annecy, Chamonix",
   description:
-    "Découvrez la numérologie stratégique® avec Marie. Un outil d'analyse et de compréhension de soi pour identifier vos besoins fondamentaux, vos freins et vos potentiels à activer.",
+    "Numérologie stratégique® en Haute-Savoie avec Marie (Megève). Identifiez vos besoins fondamentaux, vos freins et vos potentiels. Consultations à distance partout en France — Annecy, Chamonix, Sallanches, Cluses.",
   alternates: { canonical: "https://www.lesclesvibratoires.fr/numerologie" },
 };
 
@@ -34,6 +34,11 @@ export default function Numerologie() {
             <div className="w-24 h-0.5 bg-gradient-to-r from-transparent via-[#d4af37] to-transparent mx-auto mb-8" />
           </FadeIn>
           <FadeUp delay={0.2}>
+            <p className="text-base text-[#8B6F47] mb-4">
+              avec Marie — en Haute-Savoie (Megève), consultations à distance partout en France
+            </p>
+          </FadeUp>
+          <FadeUp delay={0.25}>
             <p className="text-lg sm:text-xl text-[#7D7068] leading-relaxed mb-6 max-w-3xl mx-auto">
               La numérologie stratégique® est une approche moderne et concrète de la numérologie, 
               développée par Lydie Castells. Elle vous offre une lecture précise de votre personnalité 

@@ -5,9 +5,9 @@ import ContactForm from "@/components/ContactForm";
 import { FadeIn, FadeUp, Stagger, StaggerItem } from "@/components/motion";
 
 export const metadata: Metadata = {
-  title: "Contact & Réservation",
+  title: "Contact & Réservation — Marie en Haute-Savoie (Megève)",
   description:
-    "Contactez Marie pour prendre rendez-vous en numérologie stratégique® ou soins énergétiques. Consultations à distance, toute la France.",
+    "Contactez Marie en Haute-Savoie pour prendre rendez-vous en numérologie stratégique®, magnétisme ou tarologie. Consultations à distance partout en France — Annecy, Chamonix, Sallanches.",
   alternates: { canonical: "https://www.lesclesvibratoires.fr/contact" },
 };
 
@@ -85,7 +85,7 @@ export default function Contact() {
                   </svg>
                 </div>
                 <h3 className="font-semibold text-[#3A2F25] mb-1">Localisation</h3>
-                <p className="text-sm text-[#7D7068]">Haute-Savoie (Megève)</p>
+                <p className="text-sm text-[#7D7068]">Megève — Haute-Savoie</p>
                 <p className="text-xs text-[#7D7068] mt-1">
                   Consultations à distance (visio)
                 </p>
@@ -123,6 +123,29 @@ export default function Contact() {
               </div>
             </StaggerItem>
           </Stagger>
+        </div>
+      </section>
+
+      {/* Zone d'intervention */}
+      <section className="py-12 bg-white border-t border-[#E8E0D6]">
+        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+          <FadeUp>
+            <h2 className="font-[family-name:var(--font-cormorant)] text-2xl sm:text-3xl font-semibold text-[#3A2F25] mb-3">
+              Zone d&apos;intervention en Haute-Savoie
+            </h2>
+            <div className="w-16 h-0.5 bg-gradient-to-r from-transparent via-[#d4af37] to-transparent mx-auto mb-6" />
+            <p className="text-[#7D7068] leading-relaxed max-w-3xl mx-auto mb-4">
+              Mon cabinet est situé à <strong className="text-[#3A2F25]">Megève, en Haute-Savoie</strong>.
+              Toutes les séances de numérologie, magnétisme et tarologie se déroulent{" "}
+              <strong className="text-[#3A2F25]">à distance, en visioconférence</strong>, ce qui me permet
+              d&apos;accompagner aussi bien des personnes en Haute-Savoie que partout en France.
+            </p>
+            <p className="text-[#7D7068] text-sm leading-relaxed max-w-3xl mx-auto">
+              Villes desservies en Haute-Savoie : Megève, Sallanches, Saint-Gervais-les-Bains,
+              Combloux, Cluses, Chamonix, Annecy, La Roche-sur-Foron, Bonneville, Thonon-les-Bains,
+              Évian-les-Bains, Annemasse, Rumilly — et toutes les communes du département.
+            </p>
+          </FadeUp>
         </div>
       </section>
 

@@ -22,7 +22,9 @@ export default function Footer() {
               </h3>
             </div>
             <p className="text-[#C4B9AD] mb-2 leading-relaxed">
-              Accompagnement en numérologie stratégique®, tarologie et soins énergétiques.
+              Accompagnement en numérologie stratégique®, tarologie et soins énergétiques
+              en <span className="text-white">Haute-Savoie</span> (Megève) — consultations à distance
+              partout en France.
             </p>
             <p className="text-[#D4AF37] italic text-sm mb-6">
               L&apos;énergie et la stratégie au service de votre éveil intérieur.

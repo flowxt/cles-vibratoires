@@ -278,8 +278,49 @@ export default function Home() {
         </div>
       </section>
 
+      {/* Zone d'intervention */}
+      <section className="py-16 bg-[#FDFBF8]">
+        <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+          <FadeUp>
+            <div className="text-center mb-10">
+              <p className="text-[#8B6F47] text-sm tracking-[0.3em] uppercase mb-4">
+                Zone d&apos;intervention
+              </p>
+              <h2 className="font-[family-name:var(--font-cormorant)] text-3xl sm:text-4xl font-semibold text-[#3A2F25] mb-4">
+                Numérologie & soins énergétiques en Haute-Savoie
+              </h2>
+              <div className="w-16 h-0.5 bg-gradient-to-r from-transparent via-[#d4af37] to-transparent mx-auto mb-6" />
+              <p className="text-[#7D7068] max-w-3xl mx-auto leading-relaxed">
+                Installée en <strong className="text-[#3A2F25]">Haute-Savoie à Megève</strong>,
+                j&apos;accompagne mes clients en <strong>numérologie stratégique®</strong>,{" "}
+                <strong>magnétisme</strong> et <strong>tarologie</strong>.
+                Toutes mes consultations se déroulent <strong className="text-[#3A2F25]">à distance, en visioconférence</strong>,
+                ce qui me permet d&apos;accueillir des personnes partout en Haute-Savoie et dans toute la France.
+              </p>
+            </div>
+          </FadeUp>
+
+          <FadeUp delay={0.1}>
+            <div className="bg-white rounded-2xl p-8 sm:p-10 shadow-md border border-[#E8E0D6]">
+              <p className="text-[#3A2F25] font-semibold mb-4 text-center">
+                Villes principales desservies en Haute-Savoie
+              </p>
+              <p className="text-[#7D7068] text-center leading-relaxed">
+                Megève · Sallanches · Saint-Gervais-les-Bains · Combloux · Cluses ·
+                Chamonix · Annecy · La Roche-sur-Foron · Bonneville · Thonon-les-Bains ·
+                Évian-les-Bains · Annemasse · Rumilly
+              </p>
+              <p className="text-[#7D7068] text-center text-sm mt-4 italic">
+                Et bien au-delà — toutes les consultations étant à distance, je travaille
+                avec des personnes dans toute la France.
+              </p>
+            </div>
+          </FadeUp>
+        </div>
+      </section>
+
       {/* CTA Section */}
-      <section className="py-20 bg-[#FDFBF8]">
+      <section className="py-20 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <ScaleIn>
             <div className="bg-gradient-to-br from-[#F5EDE3] to-white rounded-3xl p-8 sm:p-12 lg:p-16 text-center shadow-xl">

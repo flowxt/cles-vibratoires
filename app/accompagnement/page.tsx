@@ -4,9 +4,9 @@ import { CAL } from "@/lib/config";
 import { FadeIn, FadeUp, ScaleIn, Stagger, StaggerItem } from "@/components/motion";
 
 export const metadata: Metadata = {
-  title: "Accompagnements",
+  title: "Accompagnements Numérologie & Tarologie en Haute-Savoie",
   description:
-    "Accompagnements personnalisés en numérologie stratégique® et tarologie. Parentalité, couple, compréhension de soi. Découvrez les formules proposées par Marie.",
+    "Accompagnements personnalisés en numérologie stratégique® et tarologie avec Marie en Haute-Savoie (Megève). Parentalité, couple, compréhension de soi. Séances à distance partout en France.",
   alternates: { canonical: "https://www.lesclesvibratoires.fr/accompagnement" },
 };
 
@@ -42,6 +42,11 @@ export default function Accompagnement() {
               <div className="w-24 h-0.5 bg-gradient-to-r from-transparent via-[#d4af37] to-transparent mx-auto mb-8" />
             </FadeIn>
             <FadeUp delay={0.2}>
+              <p className="text-base text-[#8B6F47] mb-4">
+                avec Marie — Haute-Savoie (Megève), accompagnement à distance partout en France
+              </p>
+            </FadeUp>
+            <FadeUp delay={0.25}>
               <p className="text-lg text-[#7D7068] max-w-3xl mx-auto leading-relaxed">
                 J&apos;accompagne les parents à mieux se connaître eux-mêmes et à comprendre
                 le fonctionnement de leur enfant, pour construire ensemble des relations

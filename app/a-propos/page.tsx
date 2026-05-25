@@ -3,9 +3,9 @@ import Link from "next/link";
 import { FadeIn, FadeUp, Stagger, StaggerItem } from "@/components/motion";
 
 export const metadata: Metadata = {
-  title: "À Propos — Marie",
+  title: "À Propos — Marie, numérologue & magnétiseuse en Haute-Savoie",
   description:
-    "Découvrez le parcours de Marie, praticienne en numérologie stratégique® et soins énergétiques. Infirmière, maman de 2 enfants neuroatypiques, une approche authentique et bienveillante.",
+    "Marie, praticienne en numérologie stratégique®, magnétisme et tarologie en Haute-Savoie (Megève). Infirmière, maman de 2 enfants neuroatypiques, une approche authentique et bienveillante.",
   alternates: { canonical: "https://www.lesclesvibratoires.fr/a-propos" },
 };
 

@@ -3,9 +3,9 @@ import Link from "next/link";
 import { FadeIn, FadeUp, ScaleIn, Stagger, StaggerItem } from "@/components/motion";
 
 export const metadata: Metadata = {
-  title: "Tarologie & Psycho-Tarot",
+  title: "Tarologie & Psycho-Tarot en Haute-Savoie — Megève",
   description:
-    "Guidance et psycho-tarot avec Marie. Un outil d'introspection non divinatoire pour explorer vos blocages inconscients et avancer avec clarté.",
+    "Tarologie, guidance et psycho-tarot avec Marie en Haute-Savoie (Megève). Un outil d'introspection non divinatoire pour explorer vos blocages et avancer. Séances à distance partout en France.",
   alternates: { canonical: "https://www.lesclesvibratoires.fr/tarologie" },
 };
 
@@ -33,6 +33,11 @@ export default function Tarologie() {
               <div className="w-24 h-0.5 bg-gradient-to-r from-transparent via-[#d4af37] to-transparent mx-auto mb-8" />
             </FadeIn>
             <FadeUp delay={0.2}>
+              <p className="text-base text-[#8B6F47] mb-4">
+                avec Marie — en Haute-Savoie (Megève), séances à distance partout en France
+              </p>
+            </FadeUp>
+            <FadeUp delay={0.25}>
               <p className="text-lg text-[#7D7068] max-w-2xl mx-auto leading-relaxed">
                 Un outil puissant de connaissance de soi et de mise en lumière,
                 pour aller au cœur de vos blocages et vous accompagner vers la mise en action.
