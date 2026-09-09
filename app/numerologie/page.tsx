@@ -648,6 +648,24 @@ export default function Numerologie() {
               </div>
             </div>
 
+            {/* Note certification EDNS / ICERN */}
+            <div className="max-w-3xl mx-auto mt-6 bg-[#F5EDE3]/50 rounded-xl p-6 border border-[#8B6F47]/10">
+              <div className="flex items-start gap-3">
+                <svg className="w-5 h-5 text-[#8B6F47] flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                </svg>
+                <p className="text-sm text-[#7D7068]">
+                  <strong className="text-[#3A2F25]">Certification professionnelle :</strong> Dans le cadre de ma
+                  démarche de certification Cycle 2 de l&apos;EDNS, l&apos;organisme certificateur peut être amené à
+                  vérifier la réalité des accompagnements réalisés. Vos coordonnées téléphoniques peuvent lui être
+                  transmises à cette seule fin, sans usage commercial ni de prospection.{" "}
+                  <Link href="/cgv" className="text-[#8B6F47] hover:underline">
+                    En savoir plus dans les CGV
+                  </Link>.
+                </p>
+              </div>
+            </div>
+
             <div className="text-center mt-10">
               <CalendlyButton />
             </div>

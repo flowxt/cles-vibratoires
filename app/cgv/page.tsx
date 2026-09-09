@@ -181,6 +181,26 @@ export default function CGV() {
               </a>.
             </p>
 
+            <h3 className="font-semibold text-[#3A2F25] mt-8 mb-3">
+              Certification professionnelle (EDNS – ICERN)
+            </h3>
+            <p>
+              Dans le cadre de ma démarche de certification professionnelle Cycle 2 de l&apos;EDNS,
+              l&apos;organisme certificateur peut être amené à vérifier la réalité des accompagnements réalisés.
+              À ce titre, je peux être amené(e) à lui transmettre vos coordonnées téléphoniques afin qu&apos;il
+              puisse, le cas échéant, vous contacter pour confirmer que vous avez bien bénéficié d&apos;une{" "}
+              <strong className="text-[#3A2F25]">consultation complète en Numérologie Stratégique®</strong>.
+            </p>
+            <p>
+              Votre numéro sera utilisé exclusivement à cette fin et ne sera pas utilisé à des fins commerciales,
+              de prospection ou d&apos;information. Il sera conservé pendant la durée nécessaire à la procédure de
+              certification, puis supprimé conformément aux règles applicables en matière de protection des données.
+            </p>
+            <p>
+              Vous pouvez naturellement demander des informations complémentaires sur l&apos;utilisation de vos données
+              et exercer vos droits conformément au RGPD.
+            </p>
+
             <h2 className="font-[family-name:var(--font-cormorant)] text-2xl font-semibold text-[#3A2F25] mt-10 mb-4">
               Article 9 — Responsabilité
             </h2>
